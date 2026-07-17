@@ -1,0 +1,12 @@
+{
+  "name": "academia-sinpiloto",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Academia + Simulador de Ventas de SinPiloto (sitio estático).",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": ["sinpiloto", "ventas", "entrenamiento", "simulador"],
+  "license": "UNLICENSED"
+}
